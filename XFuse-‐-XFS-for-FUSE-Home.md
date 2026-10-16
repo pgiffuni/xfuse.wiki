@@ -48,7 +48,7 @@ These technical constraints originate from the 64-bit architecture laid out in t
 
 For engineers developing the user-space FUSE parser or validating raw disk structures, consult the following comprehensive layout material:
 
-* **Foundational Academic Design:** [SGI Scalability in the XFS File System (USENIX 1996)](https://www.usenix.org/conference/1996-usenix-technical-conference/scalability-xfs-file-system)
+* **Foundational Academic Design:** [SGI Scalability in the XFS File System (USENIX 1996)](https://www.usenix.org/conference/usenix-1996-annual-technical-conference/scalability-xfs-file-system)
 * **On-Disk Internal Structures Layout:** Read the [Linux Kernel XFS Documentation](https://docs.kernel.org/filesystems/xfs/index.html) for detailed bytes specifications of the superblock, AG headers, and B⁺ tree structures.
 * **XFS Design Deep Dives:** Refer to the comprehensive [Linux Kernel XFS Design Reference Manual](https://docs.kernel.org/filesystems/xfs/xfs_design.html) for detailed metadata field representations.
 * **Userspace Command Implementations:** Review upstream source code implementations via the [SGI xfsprogs Git Repository](https://git.kernel.org/pub/scm/fs/xfs/xfsprogs-dev.git) for reference implementations of checking, parsing, and structural tools.
