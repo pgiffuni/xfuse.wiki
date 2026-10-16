@@ -1,6 +1,6 @@
 # XFS Filesystem: Core Architecture Summary
 
-This repository implements **XFS for FUSE**, a user-space driver for the high-performance XFS filesystem. This document provides a technical summary of the core architecture established in the foundational 1996 USENIX whitepaper [*"Scalability in the XFS File System"*](https://www.usenix.org/conference/1996-usenix-technical-conference/scalability-xfs-file-system) by Silicon Graphics, Inc. (SGI), tailored for FUSE development reference.
+This repository implements **XFS for FUSE**, a user-space driver for the high-performance XFS filesystem. This document provides a technical summary of the core architecture established in the foundational 1996 USENIX whitepaper [*"Scalability in the XFS File System"*](https://www.usenix.org/conference/usenix-1996-annual-technical-conference/scalability-xfs-file-system) by Silicon Graphics, Inc. (SGI), tailored for FUSE development reference.
 
 ---
 
